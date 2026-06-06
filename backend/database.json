@@ -1,0 +1,784 @@
+{
+  "users": [
+    {
+      "id": "user-z0av4f3m7",
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "$2a$10$EMzY1eIXHGhk5xdwTw3T0u9fzg/8tZZsWJblKEG4Y4ZoBmaxUFdjq",
+      "createdAt": "2026-06-06T10:31:29.031Z"
+    },
+    {
+      "id": "user-slxl8dcsv",
+      "name": "Preetham Reddy",
+      "email": "preetham2805@gmail.com",
+      "password": "$2a$10$3d9NAxv8h76PfENOt85lEOYkemr8X6s5/RXyukqFvtkbBhXsVGD0y",
+      "createdAt": "2026-06-06T10:34:05.978Z"
+    }
+  ],
+  "invoices": [
+    {
+      "_id": "inv-0z2xhfvjs",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Rahul Verma",
+      "customerEmail": "rahul.verma@gmail.com",
+      "customerAddress": "Bangalore, Karnataka",
+      "invoiceNumber": "INV-2026-001",
+      "invoiceDate": "2026-06-09",
+      "dueDate": "2026-06-23",
+      "items": [
+        {
+          "itemName": "UI/UX Design",
+          "quantity": 2,
+          "unitPrice": 12000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "pending",
+      "subtotal": 24000,
+      "taxAmount": 4320,
+      "grandTotal": 28320,
+      "userId": "user-z0av4f3m7",
+      "createdAt": "2026-06-09T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-s09tornxj",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Sarah Williams",
+      "customerEmail": "sarah.w@gmail.com",
+      "customerAddress": "Manchester, UK",
+      "invoiceNumber": "INV-2026-002",
+      "invoiceDate": "2026-05-09",
+      "dueDate": "2026-05-23",
+      "items": [
+        {
+          "itemName": "Database Design",
+          "quantity": 2,
+          "unitPrice": 10000
+        },
+        {
+          "itemName": "UI/UX Design",
+          "quantity": 2,
+          "unitPrice": 12000
+        },
+        {
+          "itemName": "Cloud Hosting",
+          "quantity": 2,
+          "unitPrice": 5000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 54000,
+      "taxAmount": 9720,
+      "grandTotal": 63720,
+      "userId": "user-z0av4f3m7",
+      "createdAt": "2026-05-09T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-iu39nwpmv",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Rahul Verma",
+      "customerEmail": "rahul.verma@gmail.com",
+      "customerAddress": "Bangalore, Karnataka",
+      "invoiceNumber": "INV-2026-003",
+      "invoiceDate": "2026-04-05",
+      "dueDate": "2026-04-19",
+      "items": [
+        {
+          "itemName": "API Development",
+          "quantity": 1,
+          "unitPrice": 15000
+        },
+        {
+          "itemName": "Cloud Hosting",
+          "quantity": 2,
+          "unitPrice": 5000
+        },
+        {
+          "itemName": "Mobile App Development",
+          "quantity": 2,
+          "unitPrice": 50000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 125000,
+      "taxAmount": 22500,
+      "grandTotal": 147500,
+      "userId": "user-z0av4f3m7",
+      "createdAt": "2026-04-05T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-2xcn5luab",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Priya Sharma",
+      "customerEmail": "priya.sharma@gmail.com",
+      "customerAddress": "Madhapur, Hyderabad",
+      "invoiceNumber": "INV-2026-004",
+      "invoiceDate": "2026-03-09",
+      "dueDate": "2026-03-23",
+      "items": [
+        {
+          "itemName": "API Development",
+          "quantity": 1,
+          "unitPrice": 15000
+        },
+        {
+          "itemName": "Website Development",
+          "quantity": 2,
+          "unitPrice": 25000
+        },
+        {
+          "itemName": "UI/UX Design",
+          "quantity": 2,
+          "unitPrice": 12000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 89000,
+      "taxAmount": 16020,
+      "grandTotal": 105020,
+      "userId": "user-z0av4f3m7",
+      "createdAt": "2026-03-09T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-47tr328yz",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Priya Sharma",
+      "customerEmail": "priya.sharma@gmail.com",
+      "customerAddress": "Madhapur, Hyderabad",
+      "invoiceNumber": "INV-2026-005",
+      "invoiceDate": "2026-02-08",
+      "dueDate": "2026-02-22",
+      "items": [
+        {
+          "itemName": "Mobile App Development",
+          "quantity": 1,
+          "unitPrice": 50000
+        },
+        {
+          "itemName": "Cloud Hosting",
+          "quantity": 2,
+          "unitPrice": 5000
+        },
+        {
+          "itemName": "Database Design",
+          "quantity": 1,
+          "unitPrice": 10000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 70000,
+      "taxAmount": 12600,
+      "grandTotal": 82600,
+      "userId": "user-z0av4f3m7",
+      "createdAt": "2026-02-08T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-kcgoplcla",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Priya Sharma",
+      "customerEmail": "priya.sharma@gmail.com",
+      "customerAddress": "Madhapur, Hyderabad",
+      "invoiceNumber": "INV-2026-006",
+      "invoiceDate": "2026-01-04",
+      "dueDate": "2026-01-18",
+      "items": [
+        {
+          "itemName": "SEO Optimization",
+          "quantity": 2,
+          "unitPrice": 8000
+        },
+        {
+          "itemName": "Mobile App Development",
+          "quantity": 2,
+          "unitPrice": 50000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 116000,
+      "taxAmount": 20880,
+      "grandTotal": 136880,
+      "userId": "user-z0av4f3m7",
+      "createdAt": "2026-01-04T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-9qh9xuyxe",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Michael Johnson",
+      "customerEmail": "michael.j@gmail.com",
+      "customerAddress": "California, USA",
+      "invoiceNumber": "INV-2026-007",
+      "invoiceDate": "2025-12-13",
+      "dueDate": "2025-12-27",
+      "items": [
+        {
+          "itemName": "Database Design",
+          "quantity": 2,
+          "unitPrice": 10000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 20000,
+      "taxAmount": 3600,
+      "grandTotal": 23600,
+      "userId": "user-z0av4f3m7",
+      "createdAt": "2025-12-13T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-f6jqripqp",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Rahul Verma",
+      "customerEmail": "rahul.verma@gmail.com",
+      "customerAddress": "Bangalore, Karnataka",
+      "invoiceNumber": "INV-2026-008",
+      "invoiceDate": "2025-11-07",
+      "dueDate": "2025-11-21",
+      "items": [
+        {
+          "itemName": "SEO Optimization",
+          "quantity": 2,
+          "unitPrice": 8000
+        },
+        {
+          "itemName": "UI/UX Design",
+          "quantity": 2,
+          "unitPrice": 12000
+        },
+        {
+          "itemName": "Database Design",
+          "quantity": 2,
+          "unitPrice": 10000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 60000,
+      "taxAmount": 10800,
+      "grandTotal": 70800,
+      "userId": "user-z0av4f3m7",
+      "createdAt": "2025-11-07T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-5lu087n1j",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Sarah Williams",
+      "customerEmail": "sarah.w@gmail.com",
+      "customerAddress": "Manchester, UK",
+      "invoiceNumber": "INV-2026-009",
+      "invoiceDate": "2025-10-06",
+      "dueDate": "2025-10-20",
+      "items": [
+        {
+          "itemName": "Mobile App Development",
+          "quantity": 2,
+          "unitPrice": 50000
+        },
+        {
+          "itemName": "SEO Optimization",
+          "quantity": 1,
+          "unitPrice": 8000
+        },
+        {
+          "itemName": "UI/UX Design",
+          "quantity": 1,
+          "unitPrice": 12000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 120000,
+      "taxAmount": 21600,
+      "grandTotal": 141600,
+      "userId": "user-z0av4f3m7",
+      "createdAt": "2025-10-06T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-f14by7sua",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Michael Johnson",
+      "customerEmail": "michael.j@gmail.com",
+      "customerAddress": "California, USA",
+      "invoiceNumber": "INV-2026-010",
+      "invoiceDate": "2025-09-10",
+      "dueDate": "2025-09-24",
+      "items": [
+        {
+          "itemName": "SEO Optimization",
+          "quantity": 1,
+          "unitPrice": 8000
+        },
+        {
+          "itemName": "Database Design",
+          "quantity": 1,
+          "unitPrice": 10000
+        },
+        {
+          "itemName": "Cloud Hosting",
+          "quantity": 1,
+          "unitPrice": 5000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 23000,
+      "taxAmount": 4140,
+      "grandTotal": 27140,
+      "userId": "user-z0av4f3m7",
+      "createdAt": "2025-09-10T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-ydswup8oc",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Sarah Williams",
+      "customerEmail": "sarah.w@gmail.com",
+      "customerAddress": "Manchester, UK",
+      "invoiceNumber": "INV-2026-011",
+      "invoiceDate": "2025-08-09",
+      "dueDate": "2025-08-23",
+      "items": [
+        {
+          "itemName": "UI/UX Design",
+          "quantity": 1,
+          "unitPrice": 12000
+        },
+        {
+          "itemName": "Database Design",
+          "quantity": 2,
+          "unitPrice": 10000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 32000,
+      "taxAmount": 5760,
+      "grandTotal": 37760,
+      "userId": "user-z0av4f3m7",
+      "createdAt": "2025-08-09T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-delcfqdg1",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Michael Johnson",
+      "customerEmail": "michael.j@gmail.com",
+      "customerAddress": "California, USA",
+      "invoiceNumber": "INV-2026-012",
+      "invoiceDate": "2025-07-14",
+      "dueDate": "2025-07-28",
+      "items": [
+        {
+          "itemName": "Website Development",
+          "quantity": 2,
+          "unitPrice": 25000
+        },
+        {
+          "itemName": "UI/UX Design",
+          "quantity": 1,
+          "unitPrice": 12000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 62000,
+      "taxAmount": 11160,
+      "grandTotal": 73160,
+      "userId": "user-z0av4f3m7",
+      "createdAt": "2025-07-14T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-g6ggo0pj7",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Rahul Verma",
+      "customerEmail": "rahul.verma@gmail.com",
+      "customerAddress": "Bangalore, Karnataka",
+      "invoiceNumber": "INV-2026-001",
+      "invoiceDate": "2026-06-09",
+      "dueDate": "2026-06-23",
+      "items": [
+        {
+          "itemName": "Website Development",
+          "quantity": 2,
+          "unitPrice": 25000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "pending",
+      "subtotal": 50000,
+      "taxAmount": 9000,
+      "grandTotal": 59000,
+      "userId": "user-slxl8dcsv",
+      "createdAt": "2026-06-09T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-of77gx4eb",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Sarah Williams",
+      "customerEmail": "sarah.w@gmail.com",
+      "customerAddress": "Manchester, UK",
+      "invoiceNumber": "INV-2026-002",
+      "invoiceDate": "2026-05-17",
+      "dueDate": "2026-05-31",
+      "items": [
+        {
+          "itemName": "Mobile App Development",
+          "quantity": 1,
+          "unitPrice": 50000
+        },
+        {
+          "itemName": "UI/UX Design",
+          "quantity": 2,
+          "unitPrice": 12000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 74000,
+      "taxAmount": 13320,
+      "grandTotal": 87320,
+      "userId": "user-slxl8dcsv",
+      "createdAt": "2026-05-17T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-ik4lwzkxa",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Priya Sharma",
+      "customerEmail": "priya.sharma@gmail.com",
+      "customerAddress": "Madhapur, Hyderabad",
+      "invoiceNumber": "INV-2026-003",
+      "invoiceDate": "2026-04-04",
+      "dueDate": "2026-04-18",
+      "items": [
+        {
+          "itemName": "Mobile App Development",
+          "quantity": 1,
+          "unitPrice": 50000
+        },
+        {
+          "itemName": "UI/UX Design",
+          "quantity": 1,
+          "unitPrice": 12000
+        },
+        {
+          "itemName": "SEO Optimization",
+          "quantity": 2,
+          "unitPrice": 8000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 78000,
+      "taxAmount": 14040,
+      "grandTotal": 92040,
+      "userId": "user-slxl8dcsv",
+      "createdAt": "2026-04-04T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-1vi6u322j",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "John Smith",
+      "customerEmail": "john.smith@gmail.com",
+      "customerAddress": "221B Baker Street, London",
+      "invoiceNumber": "INV-2026-004",
+      "invoiceDate": "2026-03-05",
+      "dueDate": "2026-03-19",
+      "items": [
+        {
+          "itemName": "UI/UX Design",
+          "quantity": 1,
+          "unitPrice": 12000
+        },
+        {
+          "itemName": "Database Design",
+          "quantity": 1,
+          "unitPrice": 10000
+        },
+        {
+          "itemName": "Mobile App Development",
+          "quantity": 2,
+          "unitPrice": 50000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 122000,
+      "taxAmount": 21960,
+      "grandTotal": 143960,
+      "userId": "user-slxl8dcsv",
+      "createdAt": "2026-03-05T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-5rus5kvh6",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Sarah Williams",
+      "customerEmail": "sarah.w@gmail.com",
+      "customerAddress": "Manchester, UK",
+      "invoiceNumber": "INV-2026-005",
+      "invoiceDate": "2026-02-09",
+      "dueDate": "2026-02-23",
+      "items": [
+        {
+          "itemName": "API Development",
+          "quantity": 2,
+          "unitPrice": 15000
+        },
+        {
+          "itemName": "SEO Optimization",
+          "quantity": 1,
+          "unitPrice": 8000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 38000,
+      "taxAmount": 6840,
+      "grandTotal": 44840,
+      "userId": "user-slxl8dcsv",
+      "createdAt": "2026-02-09T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-t27b33as1",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Michael Johnson",
+      "customerEmail": "michael.j@gmail.com",
+      "customerAddress": "California, USA",
+      "invoiceNumber": "INV-2026-006",
+      "invoiceDate": "2026-01-15",
+      "dueDate": "2026-01-29",
+      "items": [
+        {
+          "itemName": "UI/UX Design",
+          "quantity": 2,
+          "unitPrice": 12000
+        },
+        {
+          "itemName": "Mobile App Development",
+          "quantity": 2,
+          "unitPrice": 50000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 124000,
+      "taxAmount": 22320,
+      "grandTotal": 146320,
+      "userId": "user-slxl8dcsv",
+      "createdAt": "2026-01-15T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-54bx3o6t6",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Rahul Verma",
+      "customerEmail": "rahul.verma@gmail.com",
+      "customerAddress": "Bangalore, Karnataka",
+      "invoiceNumber": "INV-2026-007",
+      "invoiceDate": "2025-12-05",
+      "dueDate": "2025-12-19",
+      "items": [
+        {
+          "itemName": "API Development",
+          "quantity": 2,
+          "unitPrice": 15000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 30000,
+      "taxAmount": 5400,
+      "grandTotal": 35400,
+      "userId": "user-slxl8dcsv",
+      "createdAt": "2025-12-05T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-6a4ptjj6e",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "John Smith",
+      "customerEmail": "john.smith@gmail.com",
+      "customerAddress": "221B Baker Street, London",
+      "invoiceNumber": "INV-2026-008",
+      "invoiceDate": "2025-11-09",
+      "dueDate": "2025-11-23",
+      "items": [
+        {
+          "itemName": "Database Design",
+          "quantity": 2,
+          "unitPrice": 10000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 20000,
+      "taxAmount": 3600,
+      "grandTotal": 23600,
+      "userId": "user-slxl8dcsv",
+      "createdAt": "2025-11-09T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-v4qscjbsi",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Rahul Verma",
+      "customerEmail": "rahul.verma@gmail.com",
+      "customerAddress": "Bangalore, Karnataka",
+      "invoiceNumber": "INV-2026-009",
+      "invoiceDate": "2025-10-17",
+      "dueDate": "2025-10-31",
+      "items": [
+        {
+          "itemName": "Mobile App Development",
+          "quantity": 1,
+          "unitPrice": 50000
+        },
+        {
+          "itemName": "UI/UX Design",
+          "quantity": 1,
+          "unitPrice": 12000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 62000,
+      "taxAmount": 11160,
+      "grandTotal": 73160,
+      "userId": "user-slxl8dcsv",
+      "createdAt": "2025-10-17T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-oja9fn096",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Michael Johnson",
+      "customerEmail": "michael.j@gmail.com",
+      "customerAddress": "California, USA",
+      "invoiceNumber": "INV-2026-010",
+      "invoiceDate": "2025-09-15",
+      "dueDate": "2025-09-29",
+      "items": [
+        {
+          "itemName": "API Development",
+          "quantity": 2,
+          "unitPrice": 15000
+        },
+        {
+          "itemName": "UI/UX Design",
+          "quantity": 2,
+          "unitPrice": 12000
+        },
+        {
+          "itemName": "Mobile App Development",
+          "quantity": 1,
+          "unitPrice": 50000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 104000,
+      "taxAmount": 18720,
+      "grandTotal": 122720,
+      "userId": "user-slxl8dcsv",
+      "createdAt": "2025-09-15T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-lzwj1moeh",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Priya Sharma",
+      "customerEmail": "priya.sharma@gmail.com",
+      "customerAddress": "Madhapur, Hyderabad",
+      "invoiceNumber": "INV-2026-011",
+      "invoiceDate": "2025-08-15",
+      "dueDate": "2025-08-29",
+      "items": [
+        {
+          "itemName": "SEO Optimization",
+          "quantity": 1,
+          "unitPrice": 8000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 8000,
+      "taxAmount": 1440,
+      "grandTotal": 9440,
+      "userId": "user-slxl8dcsv",
+      "createdAt": "2025-08-15T18:30:00.000Z"
+    },
+    {
+      "_id": "inv-r6i02jew1",
+      "companyName": "Reddy Tech Solutions",
+      "companyEmail": "billing@reddytech.com",
+      "companyAddress": "45 Hi-Tech City, Hyderabad, Telangana 500081",
+      "customerName": "Michael Johnson",
+      "customerEmail": "michael.j@gmail.com",
+      "customerAddress": "California, USA",
+      "invoiceNumber": "INV-2026-012",
+      "invoiceDate": "2025-07-16",
+      "dueDate": "2025-07-30",
+      "items": [
+        {
+          "itemName": "SEO Optimization",
+          "quantity": 1,
+          "unitPrice": 8000
+        },
+        {
+          "itemName": "API Development",
+          "quantity": 2,
+          "unitPrice": 15000
+        }
+      ],
+      "taxPercentage": 18,
+      "status": "paid",
+      "subtotal": 38000,
+      "taxAmount": 6840,
+      "grandTotal": 44840,
+      "userId": "user-slxl8dcsv",
+      "createdAt": "2025-07-16T18:30:00.000Z"
+    }
+  ]
+}
